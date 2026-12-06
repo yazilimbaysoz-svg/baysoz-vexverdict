@@ -1,0 +1,22 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://baysozlabs.example/vex/2025-0003",
+  "author": "Baysöz Labs <baysozlabs@proton.me>",
+  "timestamp": "2025-06-01T00:00:00Z",
+  "version": 1,
+  "tooling": "baysoz-vexverdict",
+  "x-baysoz-labs": "Baysöz Labs <baysozlabs@proton.me>",
+  "statements": [
+    {
+      "vulnerability": "CVE-2024-1111",
+      "products": [{ "@id": "pkg:pypi/requests@2.31.0" }],
+      "status": "affected"
+    },
+    {
+      "vulnerability": "CVE-2024-2222",
+      "products": [{ "@id": "pkg:pypi/ghost@9.9.9" }],
+      "status": "not_affected",
+      "justification": "component_not_present"
+    }
+  ]
+}

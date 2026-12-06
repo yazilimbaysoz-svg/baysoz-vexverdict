@@ -1,0 +1,45 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5f1d3f0e-9d2a-4e42-9a4f-000000000001",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-06-01T00:00:00Z",
+    "supplier": { "name": "Baysöz Labs" },
+    "component": {
+      "type": "application",
+      "bom-ref": "app",
+      "name": "demo",
+      "version": "1.0.0"
+    },
+    "properties": [
+      { "name": "baysoz:attribution", "value": "Baysöz Labs <baysozlabs@proton.me>" }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.31.0",
+      "name": "requests",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/requests@2.31.0"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2024-7777",
+      "source": { "name": "NVD" },
+      "affects": [{ "ref": "pkg:pypi/requests@2.31.0" }],
+      "analysis": { "state": "not_affected" }
+    },
+    {
+      "id": "CVE-2024-7778",
+      "source": { "name": "NVD" },
+      "affects": [{ "ref": "pkg:pypi/requests@2.31.0" }],
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachablee"
+      }
+    }
+  ]
+}
